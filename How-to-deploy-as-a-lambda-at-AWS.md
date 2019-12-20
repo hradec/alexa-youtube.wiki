@@ -1,10 +1,13 @@
-I've copied the tutorial created from @hall9000v2 in the issue [#15](https://github.com/ndg63276/alexa-youtube/issues/15#issuecomment-447684487) of @ndg63276 alexa-youtube repository, just do to keep it in a more acessible place. I've edited a bit just to clarify some information about the "skill ID" to lock down the lambda function to your skill, since it wasn't very clear for me what "lock down" meant in the original text. 
+I've copied the tutorial created by @hall9000v2 in the issue [#15](https://github.com/ndg63276/alexa-youtube/issues/15#issuecomment-447684487) of @ndg63276 alexa-youtube repository, just do to keep it in a more acessible place and also to add some notes and tips from my experience doing it. I've edited a bit just to clarify some information about the "skill ID" to lock down the lambda function to your skill, since it wasn't very clear for me what "lock down" meant in the original text.
 
-If you your alexa skill tells you that it didn't receive a proper response, you can debug the execution of the lambda_function.py script by using the logs in cloudwatch, as showed in this tutorial [here](https://github.com/hradec/alexa-youtube/wiki/If-you-skill-doesn't-work---how-to-debug!!).
+Also, if you're installing the @hradec fork, the google developer key is only needed to search for playlists, channels and more specific search types. Normal video search is now done by `youtube_search` python module, which doesn't require a google developer key, and doesn't have the query quota limit enforced by google when using the developer key. (the reason I I've ran out of the daily max queries (10000) when I was testing my changes for about a couple of hours... which seemed very odd, since I didn't made 10k tests to run out of queries.)
+
+Last, if you your alexa skill tells you that it didn't receive a proper response, you can debug the execution of the lambda_function.py script by using the logs in cloudwatch, as showed in this tutorial [here](https://github.com/hradec/alexa-youtube/wiki/If-you-skill-doesn't-work---how-to-debug!!).
 
 so, enjoy the tutorial!
 
 _______________
+# @hall9000v2 Tutorial on how to deploy alexa-youtube as lambda at AWS (with some notes from @hradec)
 
 Assuming you already followed @ndg63276 instructions on setting up your Skill which is using his Endpoint and you've gotten that to work. That should be straight forward.
 
@@ -32,11 +35,13 @@ Now lets get the Function updated with @ndg63276 goods. Go and upload the zipfil
 Download that zipfile locally. After you have it, let's upload that into your Lambda Function.
 [ [[wiki/6.png|wiki/6.png]] ](http://github.com/hradec/alexa-youtube/wiki/wiki/6.png)
 
-You need to add 1 environment variable. It should be called "DEVELOPER_KEY" and value should be your Google YouTube API Key.
+> **(@hradec: If installing the @hradec fork, you don't need this for standard videos search anymore... just for search of playlists, channel, etc)**<br>
+>You need to add 1 environment variable. It should be called "DEVELOPER_KEY" and value should be your Google YouTube API Key.
 [ [[wiki/7.png|wiki/7.png]] ](http://github.com/hradec/alexa-youtube/wiki/wiki/7.png)
 
 Also, make sure you update your Memory utilization to 512MB with a timeout of 10 seconds.
 [ [[wiki/8.png|wiki/8.png]] ](http://github.com/hradec/alexa-youtube/wiki/wiki/8.png)
+>(@hradec: I had to increase the timeout to 15 seconds here, since 10 seconds was being interrupted sometimes for some reason - I also didn't change the default 128mb memory and it works fine for me.)
 
 Hit SAVE to update your Function.
 
