@@ -1,3 +1,9 @@
+I've copied the tutorial created from @hall9000v2 in the issue [#15](https://github.com/ndg63276/alexa-youtube/issues/15#issuecomment-447684487) of @ndg63276 alexa-youtube repository, just do to keep it in a more acessible place. I've edited a bit just to clarify some information about the "skill ID" to lock down the lambda function to your skill, since it wasn't very clear for me what "lock down" meant in the original text. 
+
+so, enjoy the tutorial!
+
+_______________
+
 Assuming you already followed @ndg63276 instructions on setting up your Skill which is using his Endpoint and you've gotten that to work. That should be straight forward.
 
 If you would like to use your own endpoint (this is the advanced setup in the instructions), here are some steps that might help you. Figured @ndg63276 has spent quite a bit of time giving us the skill I thought I might help with a short tutorial on the advanced section. I was able to successfully get it working.
