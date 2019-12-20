@@ -22,9 +22,9 @@ Fill out the information. Give you Function a name. Probably something like "You
 Then select a new customer role. Give it a name like "basic_lambda_execution" and select the Lambda@Edge Permissions. Down below select "Disable" on the SkillID Verification. NOTE: You can change this later if you want to lock this down. But for now, just leave it as disabled. The rest leave alone. Then "Create" your function.
 [ [[wiki/2.png|wiki/2.png]] ](http://github.com/hradec/alexa-youtube/wiki/wiki/2.png)
 
-Down below select "Disable" on the SkillID Verification. NOTE: You can change this later if you want to make sure only your skill will be able to run your lambda - the skill ID can be found in the [Endpoint] section of your alexa skill, in [Your Skill ID]. 
-But for now, just leave it as disabled. The rest leave alone. Then "Create" your function.
+Down below select "Disable" on the SkillID Verification. Then "Create" your function. 
 [ [[wiki/3.png|wiki/3.png]] ](http://github.com/hradec/alexa-youtube/wiki/wiki/3.png)
+> Alternatively, you can lock your lambda to your skill, by copying the skill id from your skill in here. More detailed explanation can be found [here](https://github.com/hradec/alexa-youtube/wiki/How-to-add-your-skill-ID-to-your-lambda-alexa-youtube,-so-only-your-skill-will-be-able-to-call-your-lambda!)
 
 Now you've got your basic Lambda Function setup. Will look like this.
 [ [[wiki/4.png|wiki/4.png]] ](http://github.com/hradec/alexa-youtube/wiki/wiki/4.png)
