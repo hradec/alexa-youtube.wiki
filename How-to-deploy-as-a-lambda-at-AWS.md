@@ -2,7 +2,7 @@ I've copied the tutorial created by @hall9000v2 in the issue [#15](https://githu
 
 Also, if you're installing the @hradec fork, the google developer key is only needed to search for playlists, channels and more specific search types. Normal video search is now done by `youtube_search` python module, which doesn't require a google developer key, and doesn't have the query quota limit enforced by google when using the developer key. (the reason I I've ran out of the daily max queries (10000) when I was testing my changes for about a couple of hours... which seemed very odd, since I didn't made 10k tests to run out of queries.)
 
-Last, if you your alexa skill tells you that it didn't receive a proper response, you can debug the execution of the lambda_function.py script by using the logs in cloudwatch, as showed in this tutorial [here](https://github.com/hradec/alexa-youtube/wiki/If-you-skill-doesn't-work---how-to-debug!!).
+Last, if you your alexa skill tells you that it didn't receive a proper response, you can debug the execution of the lambda_function.py script by using the logs in cloudwatch, as showed in this tutorial [here](https://github.com/hradec/alexa-youtube/wiki/If-alexa-skill-complains-it-didn't-receive-a-proper-response,-how-to-debug-it%3F).
 
 so, enjoy the tutorial!
 
