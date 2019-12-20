@@ -10,7 +10,7 @@ If you would like to use your own endpoint (this is the advanced setup in the in
 
 First, log into the AWS Console and go into Lambda and Create a Function
 
-![https://user-images.githubusercontent.com/7674619/50059800-565d4a80-0140-11e9-9a56-35559f1a7be3.png](https://user-images.githubusercontent.com/7674619/50059800-565d4a80-0140-11e9-9a56-35559f1a7be3.png)
+[[https://user-images.githubusercontent.com/7674619/50059800-565d4a80-0140-11e9-9a56-35559f1a7be3.png|link="https://user-images.githubusercontent.com/7674619/50059800-565d4a80-0140-11e9-9a56-35559f1a7be3.png"]]
 
 Select the Blueprints and select alexa-skills-color-expert-python (you can search for "alexa" to find it. Then hit Configure
 
