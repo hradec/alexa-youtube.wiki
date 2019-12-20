@@ -35,13 +35,13 @@ Now lets get the Function updated with @ndg63276 goods. Go and upload the zipfil
 Download that zipfile locally. After you have it, let's upload that into your Lambda Function.
 [ [[wiki/6.png|wiki/6.png]] ](http://github.com/hradec/alexa-youtube/wiki/wiki/6.png)
 
-> **(If installing the @hradec fork, you don't need this for standard videos search anymore... just for search of playlists, channel, etc)**<br>
+> **(@hradec: If installing the @hradec fork, you don't need this for standard videos search anymore... just for search of playlists, channel, etc)**<br>
 >You need to add 1 environment variable. It should be called "DEVELOPER_KEY" and value should be your Google YouTube API Key.
 [ [[wiki/7.png|wiki/7.png]] ](http://github.com/hradec/alexa-youtube/wiki/wiki/7.png)
 
 Also, make sure you update your Memory utilization to 512MB with a timeout of 10 seconds.
 [ [[wiki/8.png|wiki/8.png]] ](http://github.com/hradec/alexa-youtube/wiki/wiki/8.png)
->(@hradec I had to increase the timeout to 15 seconds here, since 10 seconds was being interrupted sometimes for some reason - I also didn't change the default 128mb memory and it works fine for me.)
+>(@hradec: I had to increase the timeout to 15 seconds here, since 10 seconds was being interrupted sometimes for some reason - I also didn't change the default 128mb memory and it works fine for me.)
 
 Hit SAVE to update your Function.
 
