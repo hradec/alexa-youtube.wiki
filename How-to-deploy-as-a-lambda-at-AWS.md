@@ -1,6 +1,6 @@
 I've copied the tutorial created from @hall9000v2 in the issue [#15](https://github.com/ndg63276/alexa-youtube/issues/15#issuecomment-447684487) of @ndg63276 alexa-youtube repository, just do to keep it in a more acessible place. I've edited a bit just to clarify some information about the "skill ID" to lock down the lambda function to your skill, since it wasn't very clear for me what "lock down" meant in the original text. 
 
-If you your alexa skill tells you that it didn't receive a proper response, you can debug the execution of the lambda_function.py script by using the logs in cloudwatch, as showed in this tutorial [here].(https://github.com/hradec/alexa-youtube/wiki/If-you-skill-doesn't-work---how-to-debug!!)
+If you your alexa skill tells you that it didn't receive a proper response, you can debug the execution of the lambda_function.py script by using the logs in cloudwatch, as showed in this tutorial [here](https://github.com/hradec/alexa-youtube/wiki/If-you-skill-doesn't-work---how-to-debug!!).
 
 so, enjoy the tutorial!
 
