@@ -10,3 +10,5 @@ By clicking on one of the logs, you can examine the result of the python script 
 By using the logs, you can examine the outputs of the script, and find out what's going wrong. You can also edit the script in aws lambda to output more debug information if needed, and see it in the logs!
 
 This way you known exactly what's going wrong when the lambda fails, since the alexa skill will only notify you that the lambda function didn't return any data, without telling you anything more to help figure things out! 
+
+If after testing the skill you don't see any new logs in cloudwatch, it means the alexa skill is not executing the lambda function at all. This means the endpoint setup is not right, so double check it according to the other tutorial! 
